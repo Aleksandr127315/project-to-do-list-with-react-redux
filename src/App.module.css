@@ -1,0 +1,71 @@
+.container {
+	display: grid;
+	place-items: center;
+	max-width: 600px;
+	margin: 50px auto;
+	padding: 20px;
+	background: #b764a751;
+	border-radius: 16px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+	font-family: 'Inter', sans-serif;
+}
+.h1 {
+	text-align: center;
+	margin-bottom: 20px;
+	color: #333;
+}
+.input {
+	width: 90%;
+	padding: 14px;
+	margin-bottom: 15px;
+	border: 2px solid #dd9ebc;
+	border-radius: 22px;
+	font-size: 20px;
+	transition: border 0.3s;
+}
+.input:focus {
+	outline: none;
+	border-color: #dc5ed8;
+}
+.button {
+	padding: 8px 16px;
+	margin-left: 8px;
+	background-color: #d865ec;
+	color: rgb(85, 83, 83);
+	border: none;
+	border-radius: 20px;
+	cursor: pointer;
+	font-weight: 600;
+	transition:
+		background-color 0.3s,
+		transform 0.2s;
+}
+.button:hover {
+	background-color: #bd09ae;
+	transform: translateY(-2px);
+}
+.button:active {
+	transform: translateY(0);
+}
+.todoItem {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 12px;
+	margin-bottom: 8px;
+	background: #f5f5f5;
+	border-radius: 12px;
+	transition: background 0.3s;
+}
+.todoItem:hover {
+	background: #e0e7ff;
+}
+.todoItem mark {
+	background-color: #650563;
+	color: #6e2063;
+}
+.li {
+	margin: 10px;
+	font-size: 20px;
+	color: #575555;
+}

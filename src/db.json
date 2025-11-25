@@ -1,0 +1,34 @@
+{
+  "todos": [
+    {
+      "id": "4d59",
+      "title": "проснуться в 8 утра",
+      "completed": false
+    },
+    {
+      "id": "dd21",
+      "title": "аааааа",
+      "completed": false
+    },
+    {
+      "id": "e032",
+      "title": "абабабабаба",
+      "completed": false
+    },
+    {
+      "id": "2904",
+      "title": "ада",
+      "completed": false
+    },
+    {
+      "id": "c1ef",
+      "title": "абвабвавб",
+      "completed": false
+    },
+    {
+      "id": "88bc",
+      "title": "адада",
+      "completed": false
+    }
+  ]
+}
